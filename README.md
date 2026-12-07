@@ -26,6 +26,10 @@ python3 main.py
 
 It prints the line — one line, nothing else. Python 3, standard library only, deterministic.
 
+## Why this line
+
+Real delay statements are written to say nothing, so the comedy here comes from one honest clause smuggled into the boilerplate. The sentence structure does the work: a long, respectable wind-up that earns the reader's trust, then a final test no studio would ever put in a press release — somebody actually played the game.
+
 ## Verification
 
 Three quick checks were run against this entry before submitting:
