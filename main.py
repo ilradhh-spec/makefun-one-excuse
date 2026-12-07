@@ -14,6 +14,7 @@ polish, no bugs, no difficult year; the failure is the one test
 that matters, delivered in the same flat tone as the good news.
 """
 
+# The whole entry is this one line; everything else in the file is plumbing.
 LINE = "After extensive internal review, we are delaying the launch: the game passed every single test we gave it, except the final one, where someone tried to play it."
 
 
