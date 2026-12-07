@@ -11,14 +11,14 @@ Running this program prints the excuse: one sentence, inside the
 fall apart at the end: the game passed every test the studio gave
 it, except the final one, where somebody tried to play it. No
 polish, no bugs, no difficult year; the failure is the one test
-that matters.
+that matters, delivered in the same flat tone as the good news.
 """
 
 LINE = "After extensive internal review, we are delaying the launch: the game passed every single test we gave it, except the final one, where someone tried to play it."
 
 
 def excuse() -> str:
-    """Return the excuse (one sentence)."""
+    """Return the excuse: one sentence, in full studio voice."""
     return LINE
 
 
